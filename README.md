@@ -3,7 +3,7 @@
 | Keys (Caps +) | Result    |
 |---------------|-----------|
 | a / o / u     | ä / ö / ü |
-| A / O / U     | ä / ö / ü |
+| A / O / U     | Ä / Ö / Ü |
 | s             | ß         |
 | S             | ẞ         |
 | e / E         | €         |
@@ -22,7 +22,7 @@ Windows provides a "US - International" keyboard layout, but this was not satisf
 
 2. Dead Keys are plentiful and somewhat frequently used characters
 
-   The key-codes for <kbd>'</kbd>, <kbd>"</kbd>, <kbd>`</kbd>, <kbd>^</kbd>, and <kbd>~</kbd> are used for different accents, but I only need one set of these and would like to be able to type quotes easily.
+   The key-codes for <kbd>'</kbd>, <kbd>"</kbd>, <kbd>`</kbd>, <kbd>^</kbd>, and <kbd>~</kbd> are used for different accents, but I only need one set of these and I would like to be able to type quotes easily.
 
 By contrast, this layout leaves Right Alt as just Alt and gates all non-standard characters behind a single dead key. The compromise is that only one set of accented characters can be typed.
 
@@ -43,7 +43,7 @@ Apparently there is also a way to configure this in the Windows Registry, ymmw.
 
 ### Prebuilt Package
 
-If you don't mind running an exe from some guy on the internet on your computer with Administrator priviledges, you can download the package attached to the [latest Release](https://github.com/424ever/keyboard/releases/latest) and run `setup.exe`.
+If you don't mind running an exe from some guy on the internet on your computer with Administrator priviledges, you can download the package attached to the [latest Release](https://github.com/424ever/usumlaut/releases/latest) and run `setup.exe`.
 
 ### Set as Default
 
